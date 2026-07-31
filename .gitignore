@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Projeto Automacao_Contratos
+output/*.docx
+output/*.pdf
+!output/.gitkeep
+

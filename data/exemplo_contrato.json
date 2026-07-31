@@ -1,0 +1,26 @@
+{
+  "contrato_id": "2026-0001",
+  "objeto": "prestação de serviços de consultoria em automação de processos",
+  "valor": "R$ 12.000,00 (doze mil reais)",
+  "forma_pagamento": "em 3 parcelas mensais e consecutivas de R$ 4.000,00, via transferência bancária",
+  "prazo": "6 (seis) meses, podendo ser renovado mediante acordo entre as partes",
+  "cidade": "São Paulo/SP",
+  "data_assinatura": "15 de julho de 2026",
+  "foro": "São Paulo/SP",
+  "contratante": {
+    "nome": "Empresa ABC Tecnologia Ltda.",
+    "documento": "CNPJ 12.345.678/0001-90",
+    "endereco": "Av. Paulista, 1000, São Paulo/SP",
+    "email": "contratos@empresaabc.com.br"
+  },
+  "contratada": {
+    "nome": "João da Silva Consultoria ME",
+    "documento": "CNPJ 98.765.432/0001-10",
+    "endereco": "Rua das Flores, 200, São Paulo/SP",
+    "email": "joao@consultoriajs.com.br"
+  },
+  "signatarios": [
+    {"nome": "Maria Souza", "email": "maria.souza@empresaabc.com.br", "papel": "contratante"},
+    {"nome": "João da Silva", "email": "joao@consultoriajs.com.br", "papel": "contratada"}
+  ]
+}
